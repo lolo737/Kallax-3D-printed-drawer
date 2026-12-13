@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kallax Drawer Insert – 3D-printed, 20 drawers</title>
+<meta name="description" content="A 3D-printable drawer insert for the IKEA Kallax cube: 20 drawers, slide-out pulls, quarter-turn latches.">
+<style>
+:root{--ink:#1d1a14;--mute:#6b6557;--bg:#faf7f0;--card:#fff;--accent:#e8a200;--line:#e6dfcf}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:920px;margin:0 auto;padding:0 22px}
+header{padding:64px 0 36px}
+.tag{display:inline-block;background:var(--accent);color:#1d1a14;font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:99px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:18px 0 14px;letter-spacing:-.02em}
+.lead{font-size:20px;color:var(--mute);max-width:640px}
+.btn{display:inline-block;margin-top:22px;background:var(--ink);color:#fff;text-decoration:none;padding:14px 24px;border-radius:10px;font-weight:600}
+.btn:hover{background:#000}
+.btn small{font-weight:400;opacity:.7;margin-left:8px}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin:0 0 14px;letter-spacing:-.01em}
+img{max-width:100%;border-radius:14px;border:1px solid var(--line);background:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:18px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font-size:28px;letter-spacing:-.02em}
+.stat span{color:var(--mute);font-size:14px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line)}
+th{background:#f3eddd;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+tr:last-child td{border-bottom:0}
+.note{background:#fff6dc;border:1px solid #f0d98a;border-radius:12px;padding:14px 18px;font-size:15px}
+.price{font-size:56px;font-weight:800;letter-spacing:-.03em}
+footer{padding:34px 0 60px;color:var(--mute);font-size:14px}
+ul{padding-left:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <span class="tag">3D-printable · Prototype</span>
+  <h1>Kallax Drawer Insert</h1>
+  <p class="lead">A little tool-chest of 20 drawers that slides into an IKEA Kallax cube. Rounded edges, slide-out pulls, quarter-turn latches, and everything prints on a normal home printer.</p>
+  <a class="btn" href="downloads/kallax_drawers.zip" download>Download the files (zip)<small>~1 MB · STL</small></a>
+</header>
+
+<section>
+  <img src="img/assembled.png" alt="Assembled insert: two columns of drawers with round latch knobs and a lid on top">
+  <p style="color:var(--mute);font-size:14px">Rough render of the assembled insert. Not a photo – none of it has been printed yet.</p>
+</section>
+
+<section>
+  <h2>What it is</h2>
+  <p>The Kallax is a lovely box for records, but a cube full of vinyl isn't much use for screws, pens or cables. This insert fills one cube with two columns of drawers, in different depths: the tiniest are about 22 mm tall, and the biggest, at the bottom of each column, is a fifth of the cube's height (65.4 mm).</p>
+  <div class="grid">
+    <div class="stat"><b>20</b><span>drawers (9 left, 11 right)</span></div>
+    <div class="stat"><b>82</b><span>printed parts in total</span></div>
+    <div class="stat"><b>327 mm</b><span>square front, fits a 330 mm cube</span></div>
+    <div class="stat"><b>~4 kg</b><span>of filament at 15% infill</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>How it's made</h2>
+  <img src="img/exploded-bay.png" alt="One bay exploded: tray, drawer, pull handle and latch knob">
+  <ul>
+    <li><b>Trays</b> stack on top of each other like slices. A small rim and recess keeps them lined up; a dab of CA glue or epoxy holds them.</li>
+    <li><b>Drawers</b> are one piece each: a front plate plus a box, sliding on the tray floor. They lift straight out.</li>
+    <li><b>Pull handles</b> slide out about 14 mm from the drawer front. They snap in with two flexing barbs, no screws.</li>
+    <li><b>Latch knobs</b> are round, quarter-turn. Turning one puts a flag into a notch in the tray above, so the drawer can't slide. It's a latch, <b>not a security lock</b>.</li>
+    <li><b>Lid</b> closes the top of each column.</li>
+  </ul>
+  <p>The whole thing is generated from a short Python script (included in the zip), so the sizes can be changed to suit a different cube or printer bed.</p>
+</section>
+
+<section>
+  <h2>How it's printed</h2>
+  <table>
+    <tr><th>Setting</th><th>Value</th></tr>
+    <tr><td>Layer height</td><td>0.2 mm, 0.4 mm nozzle</td></tr>
+    <tr><td>Walls / infill</td><td>4 walls, 15% infill</td></tr>
+    <tr><td>Supports</td><td>None needed</td></tr>
+    <tr><td>Material</td><td>PLA for trays and drawers; PETG recommended for handles and knobs (the barbs flex)</td></tr>
+    <tr><td>Bed size</td><td>Two sets in the zip: 256 mm bed (insert 240 mm deep) and 220 mm bed (insert 200 mm deep)</td></tr>
+    <tr><td>Biggest part</td><td>164 × 237 mm footprint (256 set)</td></tr>
+  </table>
+  <p>Handles and knobs are exported in their print pose (head down, standing up), so just drop them on the bed as they are.</p>
+</section>
+
+<section>
+  <h2>Parts and print time</h2>
+  <table>
+    <tr><th>Part</th><th>Qty</th><th>Approx. each</th></tr>
+    <tr><td>Trays</td><td>20</td><td>2–4 h</td></tr>
+    <tr><td>Drawers</td><td>20</td><td>2–4 h</td></tr>
+    <tr><td>Pull handles</td><td>20</td><td>about 20 min</td></tr>
+    <tr><td>Latch knobs</td><td>20</td><td>about 20 min</td></tr>
+    <tr><td>Lids</td><td>2</td><td>about 1.5 h</td></tr>
+  </table>
+  <p><b>Total: roughly 80–120 hours of printing</b>, depending on your printer. That's a rough estimate worked out from the part volumes, not a measured figure.</p>
+</section>
+
+<section>
+  <h2>Price</h2>
+  <div class="price">€15</div>
+  <p>For the <b>STL files only</b>: both bed-size sets, the generator script and a README. You print it yourself.</p>
+  <div class="note"><b>Heads up:</b> this is a first version. The geometry has been checked for collisions on the computer, but no one has printed it yet. Test-print one bay (tray, drawer, handle, knob) first. The handle barbs and the latch fit are the parts most likely to need tweaking. And measure your Kallax: the design assumes a 330 × 330 mm opening, and IKEA tolerances vary by a millimetre or two.</div>
+</section>
+
+<footer>
+  Designed by Niall O'Hara · IKEA and Kallax are trademarks of their owners; this project is not affiliated with or endorsed by IKEA.
+</footer>
+
+</div>
+</body>
+</html>
