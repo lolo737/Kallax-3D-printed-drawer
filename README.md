@@ -14,6 +14,12 @@ STL files for two printer sizes, the generator script and a README, about 1 MB.
 
 ---
 
+![Pull handles extended on every other drawer](img/render-handles-extended.png)
+
+![Colour options](img/colourways.png)
+
+*Pull handles slide out about 14 mm. Colour is just your choice of filament.*
+
 ## At a glance
 
 | | |
