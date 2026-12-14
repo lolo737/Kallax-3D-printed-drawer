@@ -2,9 +2,11 @@
 
 **A 3D-printable tool-chest of 20 drawers that slides into an IKEA Kallax cube.**
 
-![Assembled insert: two columns of drawers with round latch knobs and a lid on top](img/assembled.png)
+![Render of the insert in a Kallax-style shelf](img/render-in-kallax.png)
 
-*Rough render of the assembled insert. Not a photo: none of it has been printed yet.*
+![Close-up of the drawer fronts](img/render-closeup.png)
+
+*Computer renders in a nominal 330 mm cube. Not photos: none of it has been printed yet.*
 
 ## [⬇ Download the files (zip)](downloads/kallax_drawers.zip)
 
